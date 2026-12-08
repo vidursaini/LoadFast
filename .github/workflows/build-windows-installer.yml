@@ -9,6 +9,7 @@ jobs:
     defaults:
       run:
         shell: pwsh
+        working-directory: desktop
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -41,10 +42,10 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: LoadFast-Windows-Installer
-          path: target/windows/LoadFast-Win-Installer-x86_64.exe
+          path: desktop/target/windows/LoadFast-Win-Installer-x86_64.exe
 
       - name: Upload portable artifact
         uses: actions/upload-artifact@v4
         with:
           name: LoadFast-Windows-Portable
-          path: target/windows/LoadFast-Win-Portable-x86_64.zip
+          path: desktop/target/windows/LoadFast-Win-Portable-x86_64.zip

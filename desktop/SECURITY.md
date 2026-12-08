@@ -34,4 +34,4 @@ The *global key detector* is implemented on top of various OS-dependent APIs, in
 
 ## Reporting Security Issues
 
-To report a security issue, please email me at federicoterzi96[at]gmail.com
+To report a security issue in LoadFast, open an issue at https://github.com/vidursaini/LoadFast/issues. LoadFast is no longer developed, so issues in the core engine are best reported to [espanso](https://github.com/espanso/espanso/security).

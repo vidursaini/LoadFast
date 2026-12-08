@@ -1,17 +1,10 @@
-![LoadFast](images/logo_extended.png)
+# LoadFast for Mac
 
+> A text expander for macOS, written in Rust. Part of [LoadFast](../README.md).
 
-> A cross-platform Text Expander written in Rust
+LoadFast for Mac is a fork of [espanso](https://github.com/espanso/espanso), the open-source text expander created by [Federico Terzi](http://federicoterzi.com). Almost all of the engine is espanso's work. LoadFast changed the branding, added its own snippet UI (`loadfast-ui-new/`, built with Tauri), and ships a signed, notarized macOS build. Version 1.1.0 is the final release and works fully offline.
 
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/LoadFast/LoadFast)
-![Language](https://img.shields.io/badge/language-rust-orange)
-![Platforms](https://img.shields.io/badge/platforms-Windows%2C%20macOS%20and%20Linux-blue)
-![License](https://img.shields.io/github/license/LoadFast/LoadFast)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LoadFast/LoadFast)
-
-![example](images/example.gif)
-
-Visit the [LoadFast website](https://LoadFast.org).
+If you want an actively maintained text expander, use [espanso](https://espanso.org) itself.
 
 #### What is a Text Expander?
 
@@ -24,66 +17,16 @@ This is useful in many ways:
 * Execute **custom scripts**
 * Use **emojis** like a pro.
 
-___
+## Building
 
-## Key Features
-
-* Works on **Windows**, **macOS** and **Linux**
-* Works with almost **any program**
-* Works with **Emojis** 😄
-* Works with **Images**
-* Includes a powerful **Search Bar** 🔎
-* **Date** expansion support
-* **Custom scripts** support
-* **Shell commands** support
-* **App-specific** configurations
-* Support [Forms](https://LoadFast.org/docs/matches/forms/)
-* Expandable with **packages**
-* Built-in **package manager** for [LoadFast hub](https://hub.LoadFast.org/)
-* File based configuration
-* Support Regex triggers
-* Experimental Wayland support
-
-## Get Started
-
-Visit the [official documentation](https://LoadFast.org/docs/).
-
-If you need some help to setup LoadFast, want to ask a question or simply get involved
-in the community, you can [join the official Subreddit](https://www.reddit.com/r/LoadFast/)
- or [join the official Discord](https://discord.gg/DFcCNDg7bB)!
-
-
-## Donations
-
-LoadFast is a free, open source software developed in my (little) spare time.
-If you liked the project and would like to support further development,
-please consider making a small donation, it really helps :)
-
-[![Donate with PayPal](images/donate.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=FHNLR5DRS267E&source=url)
-
-## Team members
-
-You can check the members of the team [here](https://github.com/orgs/LoadFast/people):
-
-## Sponsors
-
-We want to thank SignPath.io for code signing the Windows binaries ❤️
-
-## Contributors
-
-Many people helped the project along the way, thank you to all of you!
-
-[![Image](https://contrib.rocks/image?repo=LoadFast/LoadFast)](https://github.com/LoadFast/LoadFast/graphs/contributors)
-
-## Remarks
-
-* Thanks to [libxdo](https://github.com/jordansissel/xdotool) and [xclip](https://github.com/astrand/xclip), used to implement the Linux port.
-* Thanks to [libxkbcommon](https://xkbcommon.org/) and [wl-clipboard](https://github.com/bugaevc/wl-clipboard), used to implement the Wayland port.
-* Thanks to [wxWidgets](https://www.wxwidgets.org/) for providing a powerful cross-platform GUI library.
-* Free code signing provided by SignPath.io, certificate by SignPath Foundation.
+The macOS build guide is in [docs/src/ch03-02-macos.md](docs/src/ch03-02-macos.md). To make the signed, notarized Mac app, run [`loadfast/scripts/bundle-macos.sh`](loadfast/scripts/bundle-macos.sh); it needs your own Apple Developer ID.
 
 ## License
 
-LoadFast was created by [Federico Terzi](http://federicoterzi.com)
-and is licensed under the [GPL-3.0 license](/LICENSE).
+espanso is Copyright (C) 2019-2022 Federico Terzi. LoadFast's changes are Copyright (C) 2025-2026 Vidur Saini. The whole app is licensed under the [GPL-3.0 license](LICENSE), so any modified version you share must stay open source under the same license.
 
+## Thanks
+
+* [espanso](https://github.com/espanso/espanso) and its contributors, for the engine this app is built on.
+* [libxdo](https://github.com/jordansissel/xdotool), [xclip](https://github.com/astrand/xclip), [libxkbcommon](https://xkbcommon.org/) and [wl-clipboard](https://github.com/bugaevc/wl-clipboard), used by espanso's Linux and Wayland ports.
+* [wxWidgets](https://www.wxwidgets.org/), the cross-platform GUI library.
